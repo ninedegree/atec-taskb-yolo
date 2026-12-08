@@ -11,9 +11,10 @@ navigation message and the mission logic are unchanged.
 - Detection recall 0.99 vs 0.59 on the same RGB-D input
 
 ## Reproduce
-1. `bash scripts/run_taskb.sh --headless --enable_cameras --steps 3000 \`
-   `  --yolo-overlay runs/demo_yolo.mp4`
-2. set `TASKB_PERCEPTION=yolo`
+1. ```bash
+   TASKB_PERCEPTION=yolo bash scripts/run_taskb.sh \
+  --headless --enable_cameras --steps 3000 \
+  --yolo-overlay runs/demo_yolo.mp4
 3. weights in `weights/best.pt`
 
 ## Dependencies
