@@ -11,10 +11,12 @@ navigation message and the mission logic are unchanged.
 - Detection recall 0.99 vs 0.59 on the same RGB-D input
 
 ## Reproduce
+
 ```bash
 TASKB_PERCEPTION=yolo bash scripts/run_taskb.sh \
   --headless --enable_cameras --steps 3000 \
   --yolo-overlay runs/demo_yolo.mp4
+```
 
 ## Dependencies
 `ultralytics` (AGPL-3.0) — installed separately, not vendored here.
