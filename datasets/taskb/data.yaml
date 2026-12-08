@@ -1,0 +1,7 @@
+path: /root/gpufree-data/Robotic/test1024/TaskB/datasets/taskb
+train: images/train
+val: images/val
+names:
+  0: sugar_box
+  1: mustard_bottle
+  2: banana

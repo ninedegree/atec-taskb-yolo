@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atec-taskb-student"
+version = "0.1.1"
+description = "Task B student assignment: B2+Z1 perception, grasping and delivery"
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch", "trimesh", "gymnasium", "Pillow"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = [
+    "taskb_student",
+    "demo",
+    "demo.navigation",
+    "demo.navigation.third_party",
+    "demo.perception",
+    "demo.perception.interface",
+    "demo.perception.stage0_frames",
+    "demo.perception.stage1_detect",
+    "demo.perception.stage2_tracks",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

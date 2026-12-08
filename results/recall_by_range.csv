@@ -1,0 +1,5 @@
+bin_low_m,bin_high_m,ground_truth,recall_detected,recall_classified
+0.0,2.0,93,1.0000,0.8280
+2.0,4.0,185,0.9946,0.9730
+4.0,6.0,167,0.9880,0.9760
+6.0,99.0,90,0.9889,0.9444

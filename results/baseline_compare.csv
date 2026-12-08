@@ -1,0 +1,4 @@
+metric,geometric,yolo
+recall,0.5925,0.9925
+false positives per frame,0.0350,0.5950
+median latency (ms),28.0006,9.6506
